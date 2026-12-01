@@ -50,7 +50,7 @@ function App() {
             </div>
           </div>
           <div className="portrait-wrap reveal">
-            <div className="portrait-frame"><img src="/himanshi.jpg" alt="Portrait of Himanshi Pal" /></div>
+            <div className="portrait-frame"><img src="./himanshi.jpg" alt="Portrait of Himanshi Pal" /></div>
           </div>
         </section>
 
@@ -74,7 +74,7 @@ function App() {
         </section>
 
         <section className="career-section" id="career">
-          <div className="bank-image reveal"><img src="/ICICI-banner.png" alt="ICICI Bank banner" /></div>
+          <div className="bank-image reveal"><img src="./ICICI-banner.png" alt="ICICI Bank banner" /></div>
           <div className="career-copy reveal">
             <p className="eyebrow">02 / Professional experience</p><h2>Career<br/><em>Profile</em></h2>
             <div className="job"><span>Current role</span><h3>Assistant Manager</h3><p>ICICI Bank · Field Ganj, Ludhiana, Punjab</p></div>
