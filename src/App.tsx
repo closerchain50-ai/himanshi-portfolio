@@ -55,11 +55,21 @@ function App() {
         </section>
 
         <section className="info-strip reveal" id="contact">
-  <article><span>01</span><div><small>Residence</small><p>Amit Vihar Colony, Street No. 3<br/>Muzaffarnagar (251001)</p></div></article>
-             <article><span>02</span><div><small>Contact</small><p><a href="tel:+919457638601">9457638601</a><br/>Guardian: Nepal Singh</p></div></article>
-          
-          
-         </section>
+          <article>
+            <span>01</span>
+            <div>
+              <small>Himanshi Details</small>
+              <div className="detail-list">
+                <p><b>DOB</b><span>10-Aug-1999</span></p>
+                <p><b>Height</b><span>5.3</span></p>
+                <p><b>Education</b><span>B.Com, M.Com</span></p>
+                <p><b>Zodiac Sign</b><span>Cancer (Kark)</span></p>
+              </div>
+            </div>
+          </article>
+          <article><span>02</span><div><small>Residence</small><p>Amit Vihar Colony, Street No. 3<br/>Muzaffarnagar (251001)</p></div></article>
+          <article><span>03</span><div><small>Contact</small><p><a href="tel:+919457638601">9457638601</a><br/>Guardian: Nepal Singh</p></div></article>
+        </section>
 
         <section className="section" id="education">
           <header className="section-head reveal"><p>01 / Academic journey</p><h2>Education</h2></header>
